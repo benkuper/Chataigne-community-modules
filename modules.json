@@ -112,6 +112,10 @@
     "https://raw.githubusercontent.com/blacknoise228/chataigne-d3-osc-module/main/module.json",
     "https://raw.githubusercontent.com/veloursdevices/karl-chataigne-module/main/module.json",
     "https://raw.githubusercontent.com/UUoocl/Keynote-Chataigne-Module/master/module.json",
-    "https://raw.githubusercontent.com/UUoocl/Shortcuts-Chataigne-Module/master/module.json" 
+    "https://raw.githubusercontent.com/UUoocl/Keynote-Response-Chataigne-Module/master/module.json",
+    "https://raw.githubusercontent.com/UUoocl/Shortcuts-Chataigne-Module/master/module.json",
+    "https://raw.githubusercontent.com/UUoocl/Shortcuts-Response-Chataigne-Module/master/module.json",
+    "https://raw.githubusercontent.com/UUoocl/Google-Meet-Chataigne-Module/master/module.json", 
+    "https://raw.githubusercontent.com/UUoocl/Zoom-Meeting-Web-Client-Chataigne-Module/master/module.json" 
   ]
 }
